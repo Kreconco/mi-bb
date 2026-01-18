@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi princesa 👑</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
+
+<style>
+body{
+margin:0;
+font-family:Segoe UI,sans-serif;
+background:linear-gradient(135deg,#ff416c,#ff4b2b);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+.heart{
+position:fixed;
+top:-10%;
+font-size:20px;
+animation:fall 8s linear infinite;
+opacity:.7;
+}
+@keyframes fall{
+to{transform:translateY(120vh);}
+}
+.modal{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.75);
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+.modal-content{
+background:#ff5a7d;
+padding:25px;
+border-radius:20px;
+width:90%;
+max-width:700px;
+max-height:80vh;
+overflow-y:auto;
+}
+.modal-content.small{max-width:420px;}
+.buttons button{
+margin:10px;
+padding:15px 30px;
+border-radius:30px;
+border:none;
+cursor:pointer;
+font-size:1em;
+animation:pulse 1.8s infinite;
+}
+@keyframes pulse{
+0%{transform:scale(1)}
+50%{transform:scale(1.08)}
+100%{transform:scale(1)}
+}
+</style>
+</head>
+
+<body>
+
+<section style="padding:50px 20px;">
+<h1>Para mi princesa 👑</h1>
+<h2>Cristel Yissell Mejía Reyes</h2>
+</section>
+
+<div class="swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<img src="foto1.jpg" style="width:300px;height:360px;object-fit:cover;border-radius:20px;">
+</div>
+<div class="swiper-slide">
+<video autoplay muted loop playsinline style="width:300px;height:360px;object-fit:cover;border-radius:20px;">
+<source src="video_carrusel.mp4" type="video/mp4">
+</video>
+</div>
+<div class="swiper-slide">
+<img src="foto2.jpg" style="width:300px;height:360px;object-fit:cover;border-radius:20px;">
+</div>
+</div>
+</div>
+
+<section style="padding:30px;">
+<h2>Nuestro tiempo juntos ⏳</h2>
+<p id="tiempo"></p>
+</section>
+
+<div class="buttons">
+<button onclick="openModal('disculpa')">💔 Discúlpame mi amor</button>
+<button onclick="openModal('carta')">💌 Carta de amor</button>
+<button onclick="openModal('video')">🎥 Nuestra historia de amor</button>
+</div>
+
+<div id="disculpa" class="modal">
+<div class="modal-content">
+<h2>Discúlpame mi amor</h2>
+<p>
+Disculpas 
+
+Mi amor vengo a escribirte este apartado mi amor por qué sé que me comporte de una manera muy mala mi amor y acepto mi errr debido a que no me expresé bien y hice que te alteraras también por decirte que no te quería golpear y eso te arto de mí mi amor 🐽❤️🥺 debido a esto mi amor sé que también vino el problema mi amor y yo solo quiero que discutamos las cosas entre los dos mi amor 🐽🥺 no quiero que esta historia de amor se acabe mi amor  por qué siempre  buscamos una solución mi amor 🐽🥺❤️ mi amor te quiero pedir una sincera disculpa mi amor 🐽🥺❤️ mi amor yo no quiero que peleemos y la verdad yo interprete mal en cuando no me hacías caso y te amanece mi amor  yo sé que eso no es lo que tenía que decir mi amor no sabe yo no puedo vivir si pedirte disculpas mi amor yo no es que me aguantes mi amor si no que siento que te aburrí mi amor y insisto por que quiero que hablemos mi amor pero sé que tengo que respetar que quiere su espacio mi amor 🐽🥺❤️😭 discúlpeme mi amor yo la amooo infinitamente mi LONGITAS hermosa 🐽🥺❤️😭
+</p>
+<button onclick="closeAll()">Cerrar</button>
+</div>
+</div>
+
+<div id="carta" class="modal">
+<div class="modal-content">
+<h2>Carta de amor</h2>
+<p>
+Carta de amor 
+
+Mi amor y esta carta te la escribí con todo mi corazón expresando y palpitando en cada mensaje de amor mi amor no sabe lo feliz que Ud me hace mi amor 🐽🥺❤️ mi amor cada día que pasa yo te quiero dar lo mejor y yo estoy armándome para darte una vida merecidas que Ud se merece mi amor por eso lucho trabajo y trabajo mi amor para darle lo mejor mi amor solo que acabo de empezar y voy bien siempre siguiendo los buenos pasos mi amor para siempre demostrarle todo mi amor mi amor yo quiero hacerle todo mi amor  darle lo mejor mi amor una vida merecida que Ud tiene ami lado mi amor y juntos de la mano saldremos adelante mi amor solo le pido mi amor que juntos hablemos miremos lo malo y lo bueno per en paz mi amor no impulsándonos mi amor 🐽🥺❤️😭 mi amor no sabe la felicidad que Ud le causa ami vida mi amor 🐽🥺❤️ la amooo con toda mi vida mi amor es lo mejor de mi vida mi amor yo cada vez que te enojo así sé que yo la regué mi amor por andar de impulsivo también mi amor 🐽🥺❤️😭 mi amor muchísimas gracias por estar en mi vida mi amor 🐽🥺❤️🥹 me encanta tanto mi amor 🐽🥺❤️🥹 LA AMOOO INFINITAMENTE MI LONGITAS HERMOSA 🐽🥺😻❤️ no sabe lo feliz que yo me siento super feliz a su lado mi amor y debo entender su carácter mi amo no impulsarlo más que es lo que hago mi amor 🐽🥺❤️la amoo infinitamente mi LONGITAS hermosa 🐽😻🥺❤️
+</p>
+<button onclick="closeAll()">Cerrar</button>
+</div>
+</div>
+
+<div id="video" class="modal">
+<div class="modal-content small">
+<h2>Nuestra historia de amor</h2>
+<video controls style="width:100%;border-radius:15px;">
+<source src="video.mp4" type="video/mp4">
+</video>
+<button onclick="closeAll()">Cerrar</button>
+</div>
+</div>
+
+<footer style="padding:30px;background:rgba(0,0,0,.25);">
+<p>TE AMOO INFINITAMENTE MI PRINCESA HERMOSA 👑❤️</p>
+<p id="msg"></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+new Swiper('.swiper',{loop:true,autoplay:{delay:3000}});
+
+const inicio=new Date('2022-09-11T00:00:00');
+setInterval(()=>{
+const a=new Date()-inicio;
+const m=Math.floor(a/60000);
+const h=Math.floor(m/60);
+const d=Math.floor(h/24);
+const mo=Math.floor(d/30);
+const y=Math.floor(mo/12);
+document.getElementById('tiempo').innerText =
+`${y} años · ${mo%12} meses · ${d%30} días · ${h%24} horas · ${m%60} minutos`;
+},1000);
+
+function openModal(id){
+document.getElementById(id).style.display='flex';
+}
+function closeAll(){
+['disculpa','carta','video'].forEach(i=>document.getElementById(i).style.display='none');
+document.getElementById('msg').innerText='Te amoo mi reina, mi princesa hermosa 👑❤️';
+}
+
+setInterval(()=>{
+const h=document.createElement('div');
+h.className='heart';
+h.innerText='❤️';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(Math.random()*20+10)+'px';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),8000);
+},500);
+</script>
+
+</body>
+</html>
